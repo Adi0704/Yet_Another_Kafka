@@ -1,4 +1,4 @@
-﻿# BD1_TejasGoyal
+﻿# BD1_Aditya Hombal
 
 This is an implementation of Kafka architecture using socket programming where we try to mimic 
 the functionalities of Kafka Broker , Kafka Consumer , Kafka Producer and Kafka Zookeeper
@@ -17,3 +17,4 @@ MainConsumer=5566
 
 
 Run in the order -> zookeeper, brokers, producers, consumers
+
